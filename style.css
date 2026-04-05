@@ -1,0 +1,39 @@
+body {
+    background-color: #f0f2f5;
+    color: #1c1e21;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+body.dark {
+    background-color: #18191a;
+    color: #e4e6eb;
+}
+
+.card {
+    text-align: center;
+    padding: 30px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background-color: #007bff;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
